@@ -4,13 +4,13 @@
 
 <p align="center">
   MSc student in <b>Data Science</b> @ University of Milano-Bicocca<br>
-  NLP · Retrieval-Augmented Generation · Text Mining · Statistical Modelling
+  Data Analysis · Machine Learning · NLP · Computer Vision · Retrieval-Augmented Generation · Explainable AI
 </p>
 
 <p align="center">
-  <img alt="Location" src="https://img.shields.io/badge/Location-Milan%2C%20Italy-1f6feb?style=flat-square&logo=googlemaps&logoColor=white">
-  <img alt="Open to" src="https://img.shields.io/badge/Open%20to-Internship%20%26%20Thesis-2ea44f?style=flat-square">
-  <img alt="Relocation" src="https://img.shields.io/badge/Relocation-Canada%20%C2%B7%20Europe-8957e5?style=flat-square">
+  <img alt="Location" src="https://img.shields.io/badge/Location-Milan%2C%20Italy-1f6feb?style=flat-square&labelColor=24292f">
+  <img alt="Open to" src="https://img.shields.io/badge/Open%20to-Internships%20%C2%B7%20Thesis%20%C2%B7%20Junior%20roles-1f6feb?style=flat-square&labelColor=24292f">
+  <img alt="Relocation" src="https://img.shields.io/badge/Relocation-Yes-1f6feb?style=flat-square&labelColor=24292f">
 </p>
 
 ---
@@ -52,21 +52,16 @@ Extended **Credibility-aware Generation** (CAG, Pan et al., EMNLP 2024) with an 
 
 ## 📚 Coursework
 
-<details>
-<summary>MSc Data Science and BSc Statistics and Information Management: main courses</summary>
+MSc in Data Science and BSc in Statistics and Information Management: main courses
 
-<br>
-
-- **Machine Learning & Deep Learning:** Machine Learning and Decision Models · Foundations of Deep Learning
+- **Machine Learning & Deep Learning:** Machine Learning and Decision Models · Foundations of Deep Learning · Reinforcement Learning
 - **NLP & Text:** Natural Language Processing · Text Mining and Search · Social Media Analytics
-- **Signal, Image & Video:** Digital Signal, Image and Video Analysis
+- **Computer Vision:** Digital Signal, Image and Video Analysis
 - **Statistical Modelling:** Statistical Modelling · Linear and Generalized Linear Models · Multivariate Analysis · High Dimensional Data Analysis · Time Series and Spatial Data
 - **Statistics & Probability:** Statistics I and II (descriptive, inferential, Bayesian) · Probability Theory · Mathematical Analysis I and II
 - **Applied Statistics:** Biostatistics and Medical Statistics · Demography
 - **Data & Databases:** Data Management and Visualization · Data Semantics · Databases · Data Processing and Analysis · Data Mining
 - **Business & Security:** Business Intelligence · Cybersecurity
-
-
 <!-- TODO: quando hai LinkedIn, decommenta e metti il link
 ## 🔗 Connect
 
