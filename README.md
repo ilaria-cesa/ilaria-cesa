@@ -1,25 +1,14 @@
+<p align="center">
+  <img src="assets/header/header.svg" alt="Ilaria – MSc Data Science · University of Milano-Bicocca" width="100%">
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="assets/header/pill-location.svg" alt="Milan, Italy" height="36">
+  <img src="assets/header/pill-open.svg" alt="Open to internships, thesis and junior roles" height="36">
+  <img src="assets/header/pill-relocation.svg" alt="Open to relocation" height="36">
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=12,20,24&text=Ilaria&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=MSc%20Data%20Science%20%C2%B7%20University%20of%20Milano-Bicocca&descSize=18&descAlignY=60" alt="Ilaria banner" width="100%"/>
-
-<br/>
-
-📍 **Milan, Italy** &nbsp;·&nbsp; 🎯 **Open to internships, thesis & junior roles** &nbsp;·&nbsp; ✈️ **Open to relocation**
-
-</div>
-
-<br/>
-
-</details>
-
-<br/>
-
-
-
----
-
-## 🎓 About Me
+<h2><img src="assets/icons/about.svg" alt="" width="36" height="36" align="absmiddle">&nbsp; About me</h2>
 
 - **Education**
   - MSc in **Data Science** @ *University of Milano-Bicocca* (2025 – present)
@@ -29,11 +18,11 @@
 - **Location:** Milan, Italy, open to relocation
 - **Open to:** internships, thesis projects and junior roles
 
-## 📖 Bachelor's thesis
+<h2><img src="assets/icons/thesis.svg" alt="" width="36" height="36" align="absmiddle">&nbsp; Bachelor's thesis</h2>
 
 Extended **Credibility-aware Generation** (CAG, Pan et al., EMNLP 2024) with an AI-text detection signal that lowers the credibility of documents likely written by LLMs, to counter source bias and the "spiral of silence" in retrieval. Theoretical study with a proof-of-concept evaluation.
 
-## 🛠️ Tech Stack
+<h2><img src="assets/icons/stack.svg" alt="" width="36" height="36" align="absmiddle">&nbsp; Tech Stack</h2>
 
 | Area | Tools |
 |---|---|
@@ -49,13 +38,13 @@ Extended **Credibility-aware Generation** (CAG, Pan et al., EMNLP 2024) with an 
 *Also exposed to: SPSS, KNIME, MongoDB, SAS, Databricks, Power BI, Tableau*
 
 
-## 📁 Featured Projects
+<h2><img src="assets/icons/projects.svg" alt="" width="36" height="36" align="absmiddle">&nbsp; Featured Projects</h2>
 
 | Project | What it does | Stack |
 |---|---|---|
 | [**Warhammer_40K_Analysis**](https://github.com/ilaria-cesa/Warhammer_40K_Analysis) | Does army cost buy victory? API acquisition, design of SQLite database and statistical analysis of a world championship | <img src="assets/badges/python.svg" alt="Python" height="32"> <img src="assets/badges/sql.svg" alt="SQL" height="32"> |
 
-## 📚 Coursework
+<h2><img src="assets/icons/coursework.svg" alt="" width="36" height="36" align="absmiddle">&nbsp; Coursework</h2>
 
 MSc in Data Science and BSc in Statistics and Information Management: main courses
 
@@ -67,10 +56,5 @@ MSc in Data Science and BSc in Statistics and Information Management: main cours
 - **Applied Statistics:** Biostatistics and Medical Statistics · Demography
 - **Data & Databases:** Data Management and Visualization · Data Semantics · Databases · Data Processing and Analysis · Data Mining
 - **Business & Security:** Business Intelligence · Cybersecurity
-<!-- TODO: quando hai LinkedIn, decommenta e metti il link
-## 🔗 Connect
 
-[![Email](https://img.shields.io/badge/Email-ilaria.cesa30@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ilaria.cesa30@gmail.com)
-<!-- TODO: quando hai LinkedIn, decommenta questa riga e metti il link
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR-LINKEDIN-URL)
--->
+<h2><img src="assets/icons/connect.svg" alt="" width="36" height="36" align="absmiddle">&nbsp; Connect</h2>
