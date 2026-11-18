@@ -38,7 +38,7 @@ Extended **Credibility-aware Generation** (CAG, Pan et al., EMNLP 2024) with an 
 | Area | Tools |
 |---|---|
 | **Languages & Query** | <img src="assets/badges/python.svg" alt="Python" height="32"> <img src="assets/badges/r.svg" alt="R" height="32"> <img src="assets/badges/sql.svg" alt="SQL" height="32"> <img src="assets/badges/neo4j.svg" alt="Neo4j" height="32"> |
-| **Python Libraries** | <img src="assets/badges/pandas.svg" alt="Pandas" height="32"> <img src="assets/badges/numpy.svg" alt="NumPy" height="32"> <img src="assets/badges/matplotlib.svg" alt="Matplotlib" height="32"> <img src="assets/badges/pytorch.svg" alt="PyTorch" height="32"> <img src="assets/badges/tensorflow.svg" alt="TensorFlow" height="32"> <img src="assets/badges/scikit-learn.svg" alt="scikit-learn" height="32"> <img src="assets/badges/beautifulsoup.svg" alt="BeautifulSoup" height="32"> |
+| **Python Libraries** | <img src="assets/badges/pandas.svg" alt="Pandas" height="32"> <img src="assets/badges/numpy.svg" alt="NumPy" height="32"> <img src="assets/badges/matplotlib.svg" alt="Matplotlib" height="32"> <img src="assets/badges/tensorflow.svg" alt="TensorFlow" height="32"> <img src="assets/badges/scikit-learn.svg" alt="scikit-learn" height="32"> <img src="assets/badges/beautifulsoup.svg" alt="BeautifulSoup" height="32"> |
 | **NLP & LLMs** | Text Preprocessing · Word Embeddings · Transformers · RAG · Text Mining & Search · AI-text detection<br><img src="assets/badges/hugging-face.svg" alt="Hugging Face" height="32"> |
 | **ML & DL** | Deep Learning · Transfer Learning · Computer Vision (Image & Video Analysis) |
 | **Statistical Modelling** | GLM · Logistic Regression · Bootstrap · Hypothesis Testing · PCA · Clustering · Time Series · Spatial Data |
