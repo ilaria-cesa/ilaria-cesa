@@ -1,12 +1,11 @@
 <p align="center">
-  <img src="assets/header/header.svg" alt="Ilaria – MSc Data Science · University of Milano-Bicocca" width="100%">
+  <img src="assets/header/header.svg" alt="Ilaria – MSc Data Science · University of Milano-Bicocca" width="100%"><br>
+  <img src="assets/header/pill-location.svg" alt="Milan, Italy">
+  <img src="assets/header/pill-open.svg" alt="Open to internships, thesis and junior roles">
+  <img src="assets/header/pill-relocation.svg" alt="Open to relocation">
+  <a href="YOUR-LINKEDIN-URL"><img src="assets/header/pill-linkedin.svg" alt="LinkedIn"></a>
 </p>
 
-<p align="center">
-  <img src="assets/header/pill-location.svg" alt="Milan, Italy" height="36">
-  <img src="assets/header/pill-open.svg" alt="Open to internships, thesis and junior roles" height="36">
-  <img src="assets/header/pill-relocation.svg" alt="Open to relocation" height="36">
-</p>
 
 <h2><img src="assets/icons/about.svg" alt="" width="36" height="36" align="absmiddle">&nbsp; About me</h2>
 
