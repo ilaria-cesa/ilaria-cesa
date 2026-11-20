@@ -56,5 +56,6 @@ MSc in Data Science and BSc in Statistics and Information Management: main cours
 - **Applied Statistics:** Biostatistics and Medical Statistics · Demography
 - **Data & Databases:** Data Management and Visualization · Data Semantics · Databases · Data Processing and Analysis · Data Mining
 - **Business & Security:** Business Intelligence · Cybersecurity
+- **Ethics & Sustainability:** Social and Juridical Issues · Green Computing
 
 <h2><img src="assets/icons/connect.svg" alt="" width="36" height="36" align="absmiddle">&nbsp; Connect</h2>
