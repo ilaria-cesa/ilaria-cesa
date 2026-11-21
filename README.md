@@ -4,6 +4,7 @@
   <img src="assets/header/pill-open.svg" alt="Open to internships, thesis and junior roles">
   <img src="assets/header/pill-relocation.svg" alt="Open to relocation">
   <a href="YOUR-LINKEDIN-URL"><img src="assets/header/pill-linkedin.svg" alt="LinkedIn"></a>
+  <a href="assets/YOUR-CV-FILE.pdf"><img src="assets/header/pill-cv.svg" alt="Download CV (PDF)"></a>
 </p>
 
 
