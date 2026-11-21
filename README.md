@@ -12,7 +12,7 @@
 
 - **Education**
   - MSc in **Data Science** @ *University of Milano-Bicocca* (2025 – present)
-  - BSc in **Statistics and Information Management** @ *University of Milano-Bicocca* (2022/25), graduated *110 cum laude*
+  - BSc in **Statistics and Information Management** @ *University of Milano-Bicocca* (2022 - 2025), *110 cum laude*
 - **Focus:** Data Analysis, Machine Learning, NLP, Retrieval-Augmented Generation, Explainable AI (XAI), Statistical Modelling
 - **Languages:** Italian (native), English (C1)
 - **Location:** Milan, Italy, open to relocation
