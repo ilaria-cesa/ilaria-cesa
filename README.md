@@ -40,9 +40,13 @@ Extended **Credibility-aware Generation** (CAG, Pan et al., EMNLP 2024) with an 
 
 <h2><img src="assets/icons/projects.svg" alt="" width="36" height="36" align="absmiddle">&nbsp; Featured Projects</h2>
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**Warhammer_40K_Analysis**](https://github.com/ilaria-cesa/Warhammer_40K_Analysis) | Does army cost buy victory? API acquisition, design of SQLite database and statistical analysis of a world championship | <img src="assets/badges/python.svg" alt="Python" height="32"> <img src="assets/badges/sql.svg" alt="SQL" height="32"> |
+|Project|What it does|Stack|
+|-|-|-|
+|[**Food-Image-Classification**](https://github.com/ilaria-cesa/Food-Image-Classification)|Transfer learning vs. CNN from scratch on a small, imbalanced food dataset, with Grad-CAM, LIME and a live demo|<img src="assets/badges/python.svg" alt="Python" height="32"> <img src="assets/badges/tensorflow.svg" alt="TensorFlow" height="32"> <img src="assets/badges/gradio.svg" alt="Gradio" height="32">|
+|[**Warhammer\_40K\_Analysis**](https://github.com/ilaria-cesa/Warhammer_40K_Analysis)|Does army cost buy victory? API acquisition, design of SQLite database and statistical analysis of a world championship|<img src="assets/badges/python.svg" alt="Python" height="32"> <img src="assets/badges/sql.svg" alt="SQL" height="32">|
+|[**Mushroom-Edibility-ML-XAI**](https://github.com/ilaria-cesa/Mushroom-Edibility-ML-XAI)|Hybrid KNIME-Python pipeline for mushroom classification with zero false negatives and SHAP explainability|<img src="assets/badges/knime.svg" alt="KNIME" height="32"> <img src="assets/badges/python.svg" alt="Python" height="32">|
+|[**Youth\_deprivation\_posets**](https://github.com/ilaria-cesa/Youth_deprivation_posets)|Poset-based identification of youth deprivation in 24 European countries, compared with a composite index|<img src="assets/badges/r.svg" alt="R" height="32">|
+|[**Trending-YouTube-Analysis**](https://github.com/ilaria-cesa/Trending-YouTube-Analysis)|Fifteen pandas exercises on the Trending YouTube dataset across 10 countries|<img src="assets/badges/python.svg" alt="Python" height="32"> <img src="assets/badges/pandas.svg" alt="pandas" height="32">|
 
 <h2><img src="assets/icons/coursework.svg" alt="" width="36" height="36" align="absmiddle">&nbsp; Coursework</h2>
 
