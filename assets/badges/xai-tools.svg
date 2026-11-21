@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="42" viewBox="0 0 134 42" role="img" aria-label="XAI Tools"><title>XAI Tools (SHAP, LIME, Grad-CAM)</title><rect width="134" height="42" rx="12" fill="#EDEAFE"/><g transform="translate(13 6)">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#4F46E5"/></linearGradient>
+<linearGradient id="l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#E0E7FF" stop-opacity=".9"/></linearGradient>
+<filter id="s" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="1.2" stdDeviation="1" flood-color="#312E81" flood-opacity=".35"/></filter></defs>
+<g filter="url(#s)"><circle cx="12.5" cy="12.5" r="9.5" fill="url(#l)" stroke="url(#g)" stroke-width="3.2"/>
+<path d="M19.5 19.5 L26.5 26.5" stroke="url(#g)" stroke-width="4.2" stroke-linecap="round"/></g>
+<rect x="7.5" y="13.5" width="3" height="5" rx="1" fill="#6366F1"/><rect x="11.5" y="9" width="3" height="9.5" rx="1" fill="#8B5CF6"/><rect x="15.5" y="11.5" width="3" height="7" rx="1" fill="#A78BFA"/>
+</g><text x="86.4" y="26.3" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#1F2937">XAI Tools</text></svg>
