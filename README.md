@@ -3,7 +3,7 @@
   <img src="assets/header/pill-location.svg" alt="Milan, Italy">
   <img src="assets/header/pill-open.svg" alt="Open to internships, thesis and junior roles">
   <img src="assets/header/pill-relocation.svg" alt="Open to relocation">
-  <a href="YOUR-LINKEDIN-URL"><img src="assets/header/pill-linkedin.svg" alt="LinkedIn"></a>
+  <a href="www.linkedin.com/in/ilaria-cesaratto"><img src="assets/header/pill-linkedin.svg" alt="LinkedIn"></a>
   <a href="assets/CV_Ilaria_Anna_Cesaratto_EN.pdf"><img src="assets/header/pill-cv.svg" alt="Download CV (PDF)"></a>
 </p>
 
@@ -68,4 +68,4 @@ MSc in Data Science and BSc in Statistics and Information Management: main cours
 <h2><img src="assets/icons/connect.svg" alt="" width="36" height="36" align="absmiddle">&nbsp; Connect</h2>
 
 - **Email:** [ilaria.cesa30@gmail.com](mailto:ilaria.cesa30@gmail.com)
-- **LinkedIn:** [LinkedIn profile](YOUR-LINKEDIN-URL)
+- **LinkedIn:** [www.linkedin.com/in/ilaria-cesaratto](www.linkedin.com/in/ilaria-cesaratto)
