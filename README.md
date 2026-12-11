@@ -66,5 +66,6 @@ MSc in Data Science and BSc in Statistics and Information Management: main cours
 - **Ethics & Sustainability:** Social and Juridical Issues · Green Computing
 
 <h2><img src="assets/icons/connect.svg" alt="" width="36" height="36" align="absmiddle">&nbsp; Connect</h2>
+
 - **Email:** [ilaria.cesa30@gmail.com](mailto:ilaria.cesa30@gmail.com)
 - **LinkedIn:** [LinkedIn profile](YOUR-LINKEDIN-URL)
